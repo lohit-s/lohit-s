@@ -1,8 +1,17 @@
-<h1 align="center">Lohit S</h1>
-<h3 align="center">Information Technology Student · Web  · Creative Designer</h3>
+<!-- ===================== HEADER (animated wave) ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Lohit%20S&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=IT%20Student%20%C2%B7%20Web%20%C2%B7%20Creative%20Designer&descSize=22&descAlignY=58" width="100%"/>
+</p>
+
+<!-- ===================== TYPING ANIMATION ===================== -->
+<p align="center">
+  <a href="https://lohit-visuals.web.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Web+%26+Mobile+App+Developer;IoT+%26+Embedded+Systems+Builder;Creative+Designer+%7C+LOHIT+VISUALS" alt="Typing animation"/>
+  </a>
+</p>
 
 <p align="center">
-  Kongu Engineering College, Erode · LOHIT VISUALS ·
+  Kongu Engineering College, Erode · LOHIT VISUALS
 </p>
 
 <p align="center">
@@ -12,9 +21,20 @@
   <a href="mailto:lohitrohan14@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
+<!-- ===================== 3D HERO (optional) =====================
+Blender / Spline-ல 3D model render பண்ணி GIF/WebP-ஆ export பண்ணு,
+repo-ல assets/3d-hero.gif னு upload பண்ணு, அப்புறம் கீழ உள்ள block-ஐ uncomment பண்ணு.
+
+<p align="center">
+  <a href="https://lohit-visuals.web.app">
+    <img src="./assets/3d-hero.gif" width="600" alt="3D showcase"/>
+  </a>
+</p>
+-->
+
 ---
 
-## About Me
+## 👋 About Me
 
 I am a third-year Information Technology student at **Kongu Engineering College**, working at the intersection of software, IoT, and visual design.
 
@@ -26,36 +46,47 @@ I am a third-year Information Technology student at **Kongu Engineering College*
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,python,c,arduino,mysql,mongodb,firebase,tailwind,git,github,vscode,figma,postman,vite"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,python,c,arduino,mysql,mongodb,firebase,tailwind,git,github,vscode,figma,postman,vite&perline=10"/>
 </p>
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### AI-Powered Smart Helmet
-An IoT safety system built around an ESP32 with a cloud backend and a companion mobile app.
-**Tech:** `ESP32` `Firebase` `React Native`
-
-### AI-Based Network Attack Forecasting (Smart India Hackathon 2026)
-A machine learning solution that forecasts network attacks from network traffic data.
-**Tech:** `Python` `Machine Learning`
-
-### TravelMate
-A travel planning application covering trips, itineraries, and budgets, designed from a UI mockup and a UML class diagram, with unit and integration testing.
-**Tech:** `Python` `MySQL`
-
-### Portfolio Website
-A personal portfolio showcasing design work and projects.
-**Tech:** `React` `Vite` `Tailwind CSS` `GSAP` `Firebase`
-Live: [lohit-visuals.web.app](https://lohit-visuals.web.app)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪖 AI-Powered Smart Helmet</h3>
+      An IoT safety system built around an ESP32 with a cloud backend and a companion mobile app.<br/><br/>
+      <b>Tech:</b> <code>ESP32</code> <code>Firebase</code> <code>React Native</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Network Attack Forecasting (SIH 2026)</h3>
+      A machine learning solution that forecasts network attacks from network traffic data.<br/><br/>
+      <b>Tech:</b> <code>Python</code> <code>Machine Learning</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧳 TravelMate</h3>
+      A travel planning application covering trips, itineraries, and budgets, designed from a UI mockup and a UML class diagram, with unit and integration testing.<br/><br/>
+      <b>Tech:</b> <code>Python</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Portfolio Website</h3>
+      A personal portfolio showcasing design work and projects.<br/><br/>
+      <b>Tech:</b> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>GSAP</code> <code>Firebase</code><br/>
+      Live: <a href="https://lohit-visuals.web.app">lohit-visuals.web.app</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Creative Work: LOHIT VISUALS
+## 🎨 Creative Work: LOHIT VISUALS
 
 | Service | Where to find it |
 | --- | --- |
@@ -66,16 +97,32 @@ Live: [lohit-visuals.web.app](https://lohit-visuals.web.app)
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=lohit-s&show_icons=true&theme=tokyonight&hide_border=true"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lohit-s&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lohit-s&theme=tokyonight&hide_border=true" height="150"/>
+</p>
+
 ---
 
-## Currently Focused On
+## 🧊 3D Contribution Graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lohit-s&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</p>
+
+---
+
+## 🎯 Currently Focused On
 
 - Machine learning for classification and forecasting
 - IoT and embedded systems with ESP32
@@ -84,10 +131,14 @@ Live: [lohit-visuals.web.app](https://lohit-visuals.web.app)
 
 ---
 
-## Let's Work Together
+## 🤝 Let's Work Together
 
 I am open to collaborations, internships, and freelance design work. Reach out through any link above.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lohit-s&label=Profile+Views&color=0e75b6&style=flat"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
 </p>
