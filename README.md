@@ -100,24 +100,6 @@ I am a third-year Information Technology student at **Kongu Engineering College*
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lohit-s&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lohit-s&theme=tokyonight&hide_border=true" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lohit-s&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</p>
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lohit-s&theme=onedark&no-frame=true&row=1&column=7&margin-w=10"/>
-</p>
-
----
-
 ## 🎯 Currently Focused On
 
 - Machine learning for classification and forecasting
