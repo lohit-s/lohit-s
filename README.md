@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Lohit%20S&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=IT%20Student%20%C2%B7%20Web%20%C2%B7%20Creative%20Designer&descSize=22&descAlignY=58" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Lohit%20S&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=IT%20Student%20%C2%B7%20Web%20%C2%B7%20Creative%20Designer&descSize=22&descAlignY=58" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://lohit-visuals.web.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Web+%26+Mobile+App+Developer;IoT+%26+Embedded+Systems+Builder;Creative+Designer+%7C+LOHIT+VISUALS" alt="Typing animation"/>
   </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lohit-s/lohit-s/main/3d-orbit.svg" width="100%" alt="3D orbit animation"/>
 </p>
 
 <p align="center">
@@ -82,6 +86,11 @@ I am a third-year Information Technology student at **Kongu Engineering College*
 | Social media post design | [Fiverr](https://www.fiverr.com/lohits2006) |
 | eBooks | Amazon KDP |
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lohit-s/lohit-s/main/1.png" width="48%" alt="LOHIT VISUALS"/>
+  <img src="https://raw.githubusercontent.com/lohit-s/lohit-s/main/2.png" width="48%" alt="Contact card"/>
+</p>
+
 ---
 
 ## 📊 GitHub Stats
@@ -101,10 +110,10 @@ I am a third-year Information Technology student at **Kongu Engineering College*
 
 ---
 
-## 🏆 card
+## 🏆 Trophies
 
 <p align="center">
-  <img src="D:\fiverr\lohit\1.png"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=lohit-s&theme=onedark&no-frame=true&row=1&column=7&margin-w=10"/>
 </p>
 
 ---
@@ -121,6 +130,10 @@ I am a third-year Information Technology student at **Kongu Engineering College*
 ## 🤝 Let's Work Together
 
 I am open to collaborations, internships, and freelance design work. Reach out through any link above.
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=F472B6&center=true&vCenter=true&width=600&lines=Let's+build+something+together+%F0%9F%9A%80;Open+for+internships+%26+freelance+work" alt="Footer typing"/>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lohit-s&label=Profile+Views&color=0e75b6&style=flat"/>
