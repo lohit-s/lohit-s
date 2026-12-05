@@ -101,10 +101,10 @@ I am a third-year Information Technology student at **Kongu Engineering College*
 
 ---
 
-## 🏆 Trophies
+## 🏆 card
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lohit-s&theme=onedark&no-frame=true&row=1&column=7&margin-w=10"/>
+  <img src="D:\fiverr\lohit\1.png"/>
 </p>
 
 ---
