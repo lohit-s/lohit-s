@@ -93,32 +93,12 @@ I am a third-year Information Technology student at **Kongu Engineering College*
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lohit-s&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lohit-s&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-## 🎯 Currently Focused On
-
-- Machine learning for classification and forecasting
-- IoT and embedded systems with ESP32
-- Full-stack development with React, Node.js, and TypeScript
-- Cloud fundamentals with AWS
-
----
-
 ## 🤝 Let's Work Together
 
 I am open to collaborations, internships, and freelance design work. Reach out through any link above.
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=F472B6&center=true&vCenter=true&width=600&lines=Let's+build+something+together+%F0%9F%9A%80;Open+for+internships+%26+freelance+work" alt="Footer typing"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lohit-s&label=Profile+Views&color=0e75b6&style=flat"/>
 </p>
 
 <p align="center">
